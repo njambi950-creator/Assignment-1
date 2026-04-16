@@ -2,7 +2,7 @@ h1 {
     color:red;
 }
 li{ 
-    color:violet;
+    color:brown;
 }
 li{text-align:left;}
 li{font-style: oblique;}
@@ -10,3 +10,11 @@ li{font-weight: 400px;}
 li{font-family: Arial, Helvetica, sans-serif;}
 li{font-size:medium;}
 li{line-height: 28px;}
+.image-row {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+image-row img {
+    width: 45%;
+}
